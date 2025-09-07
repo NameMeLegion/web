@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" type="text/css" href="styles.css">
+
+    </head>
+    <body>
+        <button id="quit-btn">
+            Выйти из акккаунта
+        </button>
+        <div id="popup" class="popup">
+            <div class="popup__content">
+                <h1 class="popup__titile">
+                    Вы действительно хотите выйти из аккаунта?
+                </h1>
+                <div class="btn-container">
+                    <button id="no-btn" class="popup__button">
+                        Нет
+                    </button>
+                    <button id="yes-btn" class="popup__button">
+                        Да
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="success" class="popup">
+            <div class="popup__content">
+                <h1 class="popup__titile">
+                    Вы успешно вышли из аккаунта
+                </h1>
+                <button id="confirm-btn" class="popup__button">
+                    Ок
+                </button>
+            </div>
+        </div>
+        <div id="overlay"></div>
+        <script src="actions.js"></script>
+    </body>
+</html>
